@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120" preserveAspectRatio="none">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00BFFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+<style>.a{animation:m 9s linear infinite}.b{animation:m 14s linear infinite reverse}@keyframes m{to{transform:translateX(-800px)}}</style>
+<g class="b" opacity=".35"><path d="M0 60 Q100 20 200 60 T400 60 T600 60 T800 60 T1000 60 T1200 60 T1400 60 T1600 60 V120 H0Z" fill="url(#g)"/></g>
+<g class="a" opacity=".6"><path d="M0 75 Q100 40 200 75 T400 75 T600 75 T800 75 T1000 75 T1200 75 T1400 75 T1600 75 V120 H0Z" fill="url(#g)"/></g>
+<rect y="105" width="800" height="15" fill="#0D1117"/></svg>

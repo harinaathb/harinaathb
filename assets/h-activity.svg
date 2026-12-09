@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="70" viewBox="0 0 800 70" font-family="'Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00BFFF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<clipPath id="c"><rect x="0" y="58" width="800" height="3"/></clipPath></defs>
+<style>
+.dot{animation:p 1.6s ease-in-out infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.2}}
+.bar{animation:s 3.2s linear infinite}@keyframes s{from{transform:translateX(-800px)}to{transform:translateX(800px)}}
+.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+</style>
+<circle class="dot" cx="14" cy="26" r="6" fill="#3FB950"/>
+<text x="32" y="32" font-size="24" font-weight="700" fill="#E6EDF3" letter-spacing="2">LIVE ACTIVITY<tspan class="cur" fill="#00BFFF">_</tspan></text>
+<text x="32" y="50" font-size="12" fill="#8B949E">commits do not lie</text>
+<rect x="0" y="58" width="800" height="3" fill="#21262D"/>
+<g clip-path="url(#c)"><rect class="bar" x="0" y="58" width="300" height="3" fill="url(#g)"/></g>
+</svg>

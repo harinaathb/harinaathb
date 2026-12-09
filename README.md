@@ -32,191 +32,73 @@ I enjoy turning concepts into working systems — from model experimentation to 
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFFF,100:0D1117&height=46&section=header&text=Core%20Competencies&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%" alt="Core Competencies" />
+<img src="assets/h-terminal.svg" width="100%" alt="Boot sequence" />
+<img src="assets/terminal.svg" width="100%" alt="Terminal: Harinaath B, Integrated M.Tech Software Engineering at VIT Chennai. Focus on LLM engineering, RAG, agentic AI and machine learning." />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br><br>
 
-**Artificial Intelligence**
-<br>Machine Learning · Deep Learning · NLP · LLM Engineering · Generative AI · Retrieval-Augmented Generation (RAG) · AI Agents · Agentic Workflows
+<img src="assets/h-arsenal.svg" width="100%" alt="Tech arsenal" />
+<img src="assets/skills.svg" width="100%" alt="Skills: Machine Learning, Deep Learning, NLP, LLM Engineering, Generative AI, RAG, AI Agents, Agentic Workflows, MLOps, Python, Java, Spring Boot, React, Node.js, Express, MongoDB, REST APIs, DSA, AWS, Docker, CI/CD, Linux, Git, GitHub, Jupyter, Ollama" />
 
-</td>
-<td width="50%" valign="top">
+<br><br>
 
-**Software Engineering**
-<br>Java · Python · Spring Boot · React · Node.js · REST APIs · MongoDB · Data Structures & Algorithms
+<img src="assets/h-projects.svg" width="100%" alt="Featured projects" />
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Cloud & DevOps**
-<br>AWS · Docker · MLOps · CI/CD · Linux
-
-</td>
-<td width="50%" valign="top">
-
-**Developer Tools**
-<br>Git · GitHub · VS Code · Jupyter · Ollama · API Development
-
-</td>
-</tr>
-</table>
-
+<a href="https://github.com/harinaathb/AIRA-AI">
+  <img src="assets/project-1.svg" width="100%" alt="AIRA-AI: autonomous research agent with multi-source web search, neural semantic reranking and streaming answers. Python, RAG, AI agents." />
+</a>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,react,nodejs,spring,mongodb,git,github,docker,aws,linux&theme=dark" alt="Tech stack icons" />
+  <a href="https://github.com/harinaathb/AIRA-AI"><img src="https://img.shields.io/github/stars/harinaathb/AIRA-AI?style=for-the-badge&logo=github&color=00BFFF&labelColor=0D1117" alt="AIRA-AI stars" /></a>
+  <a href="https://github.com/harinaathb/AIRA-AI"><img src="https://img.shields.io/github/last-commit/harinaathb/AIRA-AI?style=for-the-badge&color=00BFFF&labelColor=0D1117" alt="AIRA-AI last commit" /></a>
+</p>
+
+<a href="https://github.com/harinaathb/interview-prepAI-saas">
+  <img src="assets/project-2.svg" width="100%" alt="Interview-PrepAI: AI career SaaS with skill-gap roadmaps, interview questions and ATS-optimized resumes. React, Node.js, MongoDB, Gemini API." />
+</a>
+<p align="center">
+  <a href="https://github.com/harinaathb/interview-prepAI-saas"><img src="https://img.shields.io/github/stars/harinaathb/interview-prepAI-saas?style=for-the-badge&logo=github&color=8B5CF6&labelColor=0D1117" alt="Interview-PrepAI stars" /></a>
+  <a href="https://github.com/harinaathb/interview-prepAI-saas"><img src="https://img.shields.io/github/last-commit/harinaathb/interview-prepAI-saas?style=for-the-badge&color=8B5CF6&labelColor=0D1117" alt="Interview-PrepAI last commit" /></a>
+</p>
+
+<a href="https://github.com/harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform">
+  <img src="assets/project-3.svg" width="100%" alt="Solar PV Forecasting Engine: machine learning platform forecasting solar generation across 17 installations with CatBoost, LightGBM and XGBoost." />
+</a>
+<p align="center">
+  <a href="https://github.com/harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform"><img src="https://img.shields.io/github/stars/harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform?style=for-the-badge&logo=github&color=3FB950&labelColor=0D1117" alt="Solar PV stars" /></a>
+  <a href="https://github.com/harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform"><img src="https://img.shields.io/github/last-commit/harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform?style=for-the-badge&color=3FB950&labelColor=0D1117" alt="Solar PV last commit" /></a>
 </p>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFFF,100:0D1117&height=46&section=header&text=Featured%20Projects&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%" alt="Featured Projects" />
+<img src="assets/h-method.svg" width="100%" alt="How I build" />
+<img src="assets/method.svg" width="100%" alt="Build, learn, experiment, debug, deploy" />
 
-<p align="center">
-  <a href="https://github.com/harinaathb/AIRA-AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=harinaathb&repo=AIRA-AI&theme=radical&hide_border=true" alt="AIRA-AI repository card" />
-  </a>
-  <a href="https://github.com/harinaathb/interview-prepAI-saas">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=harinaathb&repo=interview-prepAI-saas&theme=radical&hide_border=true" alt="Interview-PrepAI SaaS repository card" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=harinaathb&repo=Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform&theme=radical&hide_border=true" alt="Solar PV Forecasting Engine repository card" />
-  </a>
-</p>
+<br><br>
 
-### 1. AIRA-AI — Autonomous AI Research Agent
-
-**Category:** LLM Engineering · Retrieval-Augmented Generation · Agentic AI
-**Stack:** Python · LLM APIs · Semantic Reranking · Streaming Generation
-**Repository:** [harinaathb/AIRA-AI](https://github.com/harinaathb/AIRA-AI)
-
-An autonomous research agent that answers complex questions by gathering evidence from the web, ranking it by relevance, and generating grounded answers in real time.
-
-- Implemented multi-source web search to collect candidate evidence for each query
-- Applied neural semantic passage reranking to surface the most relevant context before generation
-- Delivered real-time streaming answer generation for low-latency responses
-- Supported interactive follow-up research so users can refine and extend a line of inquiry
-
-```mermaid
-flowchart LR
-    A[User Query] --> B[Multi-Source Web Search]
-    B --> C[Neural Semantic Reranking]
-    C --> D[LLM Answer Generation]
-    D --> E[Streaming Response]
-    E --> F[Follow-up Research]
-    F --> B
-```
-
----
-
-### 2. Interview-PrepAI — AI Interview Preparation SaaS
-
-**Category:** Full-Stack AI Application · Career Tech
-**Stack:** React · Node.js · Express · MongoDB · Gemini API · JWT · Puppeteer
-**Repository:** [harinaathb/interview-prepAI-saas](https://github.com/harinaathb/interview-prepAI-saas)
-
-A SaaS platform that compares a candidate's profile against a job description and produces a personalized preparation plan and an ATS-optimized resume.
-
-- Analyzed candidate profiles against job descriptions to identify skill gaps
-- Generated 30-day skill-gap learning roadmaps
-- Produced role-specific technical and behavioral interview questions using the Gemini API
-- Compiled ATS-optimized resumes and exported them as documents with Puppeteer
-- Secured user accounts and sessions with JWT-based authentication, backed by MongoDB
-
-```mermaid
-flowchart LR
-    A[Resume + Job Description] --> B[Skill-Gap Analysis]
-    B --> C[30-Day Roadmap]
-    B --> D[Technical + Behavioral Questions]
-    B --> E[ATS-Optimized Resume]
-    E --> F[PDF Export]
-```
-
----
-
-### 3. Solar PV Forecasting Engine — National Grid Intelligence Platform
-
-**Category:** Machine Learning · Time-Series Forecasting · Data Analytics
-**Stack:** Python · CatBoost · LightGBM · XGBoost · Feature Engineering · Interactive Dashboard
-**Repository:** [harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform](https://github.com/harinaathb/Solar-PV-Power-Generation-Forecasting-Engine-National-Grid-Intelligence-Platform)
-
-An end-to-end machine learning platform that forecasts solar PV power generation across 17 installations.
-
-- Trained and compared gradient-boosting models: CatBoost, LightGBM, and XGBoost
-- Engineered microclimate features to improve forecasting inputs
-- Built an end-to-end pipeline covering preprocessing, training, and model comparison
-- Delivered an interactive analytics dashboard for exploring forecasts
-
-```mermaid
-flowchart LR
-    A[Raw PV + Weather Data] --> B[Preprocessing]
-    B --> C[Microclimate Feature Engineering]
-    C --> D[CatBoost / LightGBM / XGBoost]
-    D --> E[Model Comparison]
-    E --> F[Analytics Dashboard]
-```
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFFF,100:0D1117&height=46&section=header&text=Problem%20Solving&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%" alt="Problem Solving" />
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/B_harinaath?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
-</p>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFFF,100:0D1117&height=46&section=header&text=GitHub%20Analytics&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%" alt="GitHub Analytics" />
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harinaathb&theme=github_dark" width="48%" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harinaathb&theme=github_dark" width="48%" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=harinaathb&theme=dark&border_radius=10" width="60%" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harinaathb&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity" />
-</p>
+<img src="assets/h-activity.svg" width="100%" alt="Live activity" />
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+    <img src="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
   </picture>
 </p>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFFF,100:0D1117&height=46&section=header&text=Open%20to%20Collaborate&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%" alt="Open to Collaborate" />
+<img src="assets/h-connect.svg" width="100%" alt="Let's build something" />
 
-- Open-source contributions in AI and software engineering
-- Hackathons and collaborative development
-- Building production-oriented AI applications
-- Internships and research opportunities in ML, LLM engineering, and backend development
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFFF,100:0D1117&height=46&section=header&text=Connect&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%" alt="Connect" />
+Open to **open-source contributions, hackathons, internships and research collaborations** in AI, LLM engineering and backend development.
 
 <p align="center">
-  <a href="https://github.com/harinaathb"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/harinaath-b-632428346"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:harinaath.b2024official@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/harinaath-b-632428346"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:harinaath.b2024official@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/harinaathb?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
 </p>
 
-<div align="center">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=harinaathb&label=PROFILE+VIEWS&color=00BFFF&style=flat" alt="Profile views" />
+</p>
 
-`BUILD` → `LEARN` → `EXPERIMENT` → `DEBUG` → `DEPLOY`
-
-<img src="https://komarev.com/ghpvc/?username=harinaathb&label=PROFILE+VIEWS&color=00BFFF&style=flat" alt="Profile Views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:0D1117&height=110&section=footer&animation=twinkling" width="100%" alt="" />
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="" />
