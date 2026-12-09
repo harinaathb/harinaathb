@@ -53,7 +53,7 @@ I enjoy turning concepts into working systems — from model experimentation to 
 |:-:|:--|:--|:--|
 | 1 | [**AIRA-AI**](https://github.com/harinaathb/AIRA-AI) | Autonomous AI research agent | Python · RAG · Semantic Reranking |
 | 2 | [**Interview-PrepAI SaaS**](https://github.com/harinaathb/interview-prepAI-saas) | AI career platform | React · Node.js · Express · MongoDB · Gemini API · JWT · Puppeteer |
-| 3 | [**Cold Chain Logistics**](https://github.com/harinaathb/cold-chain-logistics) | Temperature-controlled supply chain | Logistics · Supply Chain |
+| 3 | [**Cold Chain Logistics Intelligence Platform**](https://github.com/harinaathb/Cold-Chain-Logistics-Intelligence-Platform) | Temperature-controlled supply chain | Logistics · Supply Chain |
 
 <br>
 
@@ -111,7 +111,7 @@ flowchart LR
 
 ---
 
-### 3. Cold Chain Logistics — Temperature-Controlled Supply Chain
+### 3. Cold Chain Logistics Intelligence Platform
 
 **Problem.** Perishable and temperature-sensitive goods lose value and safety when conditions are not controlled and visible along the supply chain.
 **Solution.** A logistics project focused on managing and monitoring temperature-controlled shipments from origin to delivery.
@@ -122,7 +122,7 @@ flowchart LR
 - Shipment management across the cold chain
 - Focus on visibility, reliability, and spoilage reduction
 
-[![Repository](https://img.shields.io/badge/Repository-cold--chain--logistics-0D1117?style=flat-square&logo=github)](https://github.com/harinaathb/cold-chain-logistics) ![Stars](https://img.shields.io/github/stars/harinaathb/cold-chain-logistics?style=flat-square&logo=github&labelColor=0D1117&color=00BFFF)
+[![Repository](https://img.shields.io/badge/Repository-Cold--Chain--Logistics--Intelligence--Platform-0D1117?style=flat-square&logo=github)](https://github.com/harinaathb/Cold-Chain-Logistics-Intelligence-Platform) ![Stars](https://img.shields.io/github/stars/harinaathb/Cold-Chain-Logistics-Intelligence-Platform?style=flat-square&logo=github&labelColor=0D1117&color=00BFFF)
 
 ---
 
@@ -136,14 +136,12 @@ flowchart LR
 
 ---
 
-## Contribution Snake
+## Contribution Graph
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg" alt="GitHub contribution graph snake animation" />
-  </picture>
+  <a href="https://github.com/harinaathb">
+    <img src="https://ghchart.rshah.org/00BFFF/harinaathb" alt="harinaathb GitHub contribution graph" width="100%" />
+  </a>
 </p>
 
 ---
