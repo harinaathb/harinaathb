@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # HARINAATH
 
@@ -8,13 +8,13 @@
 
 <p>
   <a href="https://github.com/harinaathb">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   </a>
-  <a href="https://www.linkedin.com/in/harinaath-b-632428346">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
   </a>
   <a href="mailto:harinaath.b2024official@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
   </a>
 </p>
 
@@ -30,69 +30,218 @@ My current interests include **Machine Learning, Deep Learning, NLP, LLM Enginee
 
 I enjoy turning concepts into working systems — from model experimentation to full-stack AI applications.
 
-<br>
+---
 
-<img src="assets/h-terminal.svg" width="100%" alt="Boot sequence" />
-<img src="assets/terminal.svg" width="100%" alt="Terminal: Harinaath B, Integrated M.Tech Software Engineering at VIT Chennai. Focus on LLM engineering, RAG, agentic AI and machine learning." />
+## Engineering Focus
 
-<br><br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="assets/h-arsenal.svg" width="100%" alt="Tech arsenal" />
-<img src="assets/skills.svg" width="100%" alt="Skills: Machine Learning, Deep Learning, NLP, LLM Engineering, Generative AI, RAG, AI Agents, Agentic Workflows, MLOps, Python, Java, Spring Boot, React, Node.js, Express, MongoDB, REST APIs, DSA, AWS, Docker, CI/CD, Linux, Git, GitHub, Jupyter, Ollama" />
+### Artificial Intelligence
 
-<br><br>
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- LLM Engineering
+- Generative AI
+- Retrieval-Augmented Generation
+- AI Agents
+- Agentic Workflows
 
-<img src="assets/h-projects.svg" width="100%" alt="Featured projects" />
+</td>
+<td width="50%" valign="top">
 
-<a href="https://github.com/harinaathb/AIRA-AI">
-  <img src="assets/project-1.svg" width="100%" alt="AIRA-AI: autonomous research agent with multi-source web search, neural semantic reranking and streaming answers. Python, RAG, AI agents." />
-</a>
+### Software Engineering
+
+- Java
+- Python
+- Spring Boot
+- React
+- Node.js
+- REST APIs
+- MongoDB
+- Data Structures & Algorithms
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Cloud & DevOps
+
+- AWS
+- Docker
+- MLOps
+- CI/CD
+- Linux
+- Cloud Fundamentals
+
+</td>
+<td width="50%" valign="top">
+
+### Developer Tools
+
+- Git
+- GitHub
+- VS Code
+- Jupyter
+- Ollama
+- API Development
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
 <p align="center">
-  <a href="https://github.com/harinaathb/AIRA-AI"><img src="https://img.shields.io/github/stars/harinaathb/AIRA-AI?style=for-the-badge&logo=github&color=00BFFF&labelColor=0D1117" alt="AIRA-AI stars" /></a>
-  <a href="https://github.com/harinaathb/AIRA-AI"><img src="https://img.shields.io/github/last-commit/harinaathb/AIRA-AI?style=for-the-badge&color=00BFFF&labelColor=0D1117" alt="AIRA-AI last commit" /></a>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,react,nodejs,spring,mongodb,git,github,docker,aws,linux&theme=dark" />
 </p>
 
-<a href="https://github.com/harinaathb/interview-prepAI-saas">
-  <img src="assets/project-2.svg" width="100%" alt="Interview-PrepAI: AI career SaaS with skill-gap roadmaps, interview questions and ATS-optimized resumes. React, Node.js, MongoDB, Gemini API." />
-</a>
+---
+
+## Selected Projects
+
+### AI-Powered Resume Intelligence Platform
+
+**AI + Full-Stack Application**
+
+An intelligent resume analysis and career assistance platform designed to help candidates identify skill gaps and improve their resumes.
+
+**Stack:** React • Node.js • Express • MongoDB • Gemini API • JWT • Puppeteer
+
+**Key capabilities**
+
+- Resume parsing and skill extraction
+- AI-powered skill-gap analysis
+- ATS optimization
+- Career assistance
+- AI-generated interview preparation
+- Resume generation
+
+---
+
+### Local LLM Assistant
+
+**Local AI Application**
+
+A privacy-focused conversational AI application built around locally hosted language models.
+
+**Stack:** Python • Streamlit • Ollama • Llama
+
+**Key capabilities**
+
+- Local LLM inference
+- Streaming responses
+- Conversational interface
+- Session-based chat history
+- No dependency on external model hosting
+
+---
+
+### Solar Power Generation Prediction
+
+**Machine Learning Forecasting**
+
+A machine-learning project focused on predicting solar power generation using ensemble gradient-boosting models.
+
+**Models:** CatBoost • LightGBM • XGBoost
+
+**Focus areas**
+
+- Data preprocessing
+- Feature engineering
+- Model training
+- Model comparison
+- Solar power prediction
+
+---
+
+## Problem Solving
+
 <p align="center">
-  <a href="https://github.com/harinaathb/interview-prepAI-saas"><img src="https://img.shields.io/github/stars/harinaathb/interview-prepAI-saas?style=for-the-badge&logo=github&color=8B5CF6&labelColor=0D1117" alt="Interview-PrepAI stars" /></a>
-  <a href="https://github.com/harinaathb/interview-prepAI-saas"><img src="https://img.shields.io/github/last-commit/harinaathb/interview-prepAI-saas?style=for-the-badge&color=8B5CF6&labelColor=0D1117" alt="Interview-PrepAI last commit" /></a>
+  <img src="https://leetcard.jacoblin.cool/B_harinaath?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
 </p>
 
+---
 
+## GitHub Analytics
 
-<br>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harinaathb&theme=github_dark" width="450" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harinaathb&theme=github_dark" width="450" alt="Most Used Languages" />
+</p>
 
-<img src="assets/h-method.svg" width="100%" alt="How I build" />
-<img src="assets/method.svg" width="100%" alt="Build, learn, experiment, debug, deploy" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=harinaathb&theme=dark&border_radius=10" width="450" alt="GitHub Streak" />
+</p>
 
-<br><br>
+---
 
-<img src="assets/h-activity.svg" width="100%" alt="Live activity" />
+## Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harinaathb&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity" />
+</p>
+
+---
+
+## Contribution Snake
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
+    <img src="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
   </picture>
 </p>
 
+---
+
+## Open Source & Collaboration
+
+I'm interested in:
+
+- Open-source contributions
+- AI and software engineering projects
+- Hackathons
+- Collaborative development
+- Building production-oriented applications
+
+---
+
+## Connect
+
+<p align="center">
+
+<a href="https://github.com/harinaathb">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+
+<a href="mailto:harinaath.b2024official@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### SYSTEM STATUS
+
+`BUILD` → `LEARN` → `EXPERIMENT` → `DEBUG` → `DEPLOY`
+
 <br>
 
-<img src="assets/h-connect.svg" width="100%" alt="Let's build something" />
+<img src="https://komarev.com/ghpvc/?username=harinaathb&label=PROFILE+VIEWS&color=00BFFF&style=flat" alt="Profile Views" />
 
-Open to **open-source contributions, hackathons, internships and research collaborations** in AI, LLM engineering and backend development.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/harinaath-b-632428346"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:harinaath.b2024official@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/harinaathb?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=harinaathb&label=PROFILE+VIEWS&color=00BFFF&style=flat" alt="Profile views" />
-</p>
-
-<img src="assets/footer.svg" width="100%" alt="" />
+</div>
