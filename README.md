@@ -60,13 +60,7 @@ I enjoy turning concepts into working systems — from model experimentation to 
   <a href="https://github.com/harinaathb/interview-prepAI-saas"><img src="https://img.shields.io/github/last-commit/harinaathb/interview-prepAI-saas?style=for-the-badge&color=8B5CF6&labelColor=0D1117" alt="Interview-PrepAI last commit" /></a>
 </p>
 
-<a href="https://github.com/harinaathb/cold-chain-logistics">
-  <img src="assets/project-3.svg" width="100%" alt="Cold Chain Logistics: temperature-controlled supply chain and shipment management project." />
-</a>
-<p align="center">
-  <a href="https://github.com/harinaathb/cold-chain-logistics"><img src="https://img.shields.io/github/stars/harinaathb/cold-chain-logistics?style=for-the-badge&logo=github&color=3FB950&labelColor=0D1117" alt="Cold Chain Logistics stars" /></a>
-  <a href="https://github.com/harinaathb/cold-chain-logistics"><img src="https://img.shields.io/github/last-commit/harinaathb/cold-chain-logistics?style=for-the-badge&color=3FB950&labelColor=0D1117" alt="Cold Chain Logistics last commit" /></a>
-</p>
+
 
 <br>
 
