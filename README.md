@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # HARINAATH
 
@@ -8,13 +8,13 @@
 
 <p>
   <a href="https://github.com/harinaathb">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  <a href="https://www.linkedin.com/in/harinaath-b-632428346">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="mailto:harinaath.b2024official@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </p>
 
@@ -32,161 +32,107 @@ I enjoy turning concepts into working systems — from model experimentation to 
 
 ---
 
-## Engineering Focus
+## Core Competencies
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Artificial Intelligence
-
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- LLM Engineering
-- Generative AI
-- Retrieval-Augmented Generation
-- AI Agents
-- Agentic Workflows
-
-</td>
-<td width="50%" valign="top">
-
-### Software Engineering
-
-- Java
-- Python
-- Spring Boot
-- React
-- Node.js
-- REST APIs
-- MongoDB
-- Data Structures & Algorithms
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### Cloud & DevOps
-
-- AWS
-- Docker
-- MLOps
-- CI/CD
-- Linux
-- Cloud Fundamentals
-
-</td>
-<td width="50%" valign="top">
-
-### Developer Tools
-
-- Git
-- GitHub
-- VS Code
-- Jupyter
-- Ollama
-- API Development
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech Stack
+| Domain | Skills |
+|:--|:--|
+| **Artificial Intelligence** | Machine Learning · Deep Learning · NLP · LLM Engineering · Generative AI · Retrieval-Augmented Generation (RAG) · AI Agents · Agentic Workflows |
+| **Software Engineering** | Java · Python · Spring Boot · React · Node.js · REST APIs · MongoDB · Data Structures & Algorithms |
+| **Cloud & DevOps** | AWS · Docker · MLOps · CI/CD · Linux |
+| **Developer Tools** | Git · GitHub · VS Code · Jupyter · Ollama · API Development |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,react,nodejs,spring,mongodb,git,github,docker,aws,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,react,nodejs,spring,mongodb,git,github,docker,aws,linux&theme=dark" alt="Technology stack icons" />
 </p>
 
 ---
 
-## Selected Projects
+## Featured Projects
 
-### AI-Powered Resume Intelligence Platform
+| # | Project | Domain | Core Stack |
+|:-:|:--|:--|:--|
+| 1 | [**AIRA-AI**](https://github.com/harinaathb/AIRA-AI) | Autonomous AI research agent | Python · RAG · Semantic Reranking |
+| 2 | [**Interview-PrepAI SaaS**](https://github.com/harinaathb/interview-prepAI-saas) | AI career platform | React · Node.js · Express · MongoDB · Gemini API · JWT · Puppeteer |
+| 3 | [**Cold Chain Logistics**](https://github.com/harinaathb/cold-chain-logistics) | Temperature-controlled supply chain | Logistics · Supply Chain |
 
-**AI + Full-Stack Application**
+<br>
 
-An intelligent resume analysis and career assistance platform designed to help candidates identify skill gaps and improve their resumes.
+### 1. AIRA-AI — Autonomous AI Research Agent
 
-**Stack:** React • Node.js • Express • MongoDB • Gemini API • JWT • Puppeteer
+**Problem.** Answering a research question well means finding sources, deciding which passages matter, and writing a grounded answer.
+**Solution.** An autonomous agent that automates that loop: it searches several sources, reranks the evidence, and streams an answer.
 
-**Key capabilities**
+**Highlights**
 
-- Resume parsing and skill extraction
-- AI-powered skill-gap analysis
-- ATS optimization
-- Career assistance
-- AI-generated interview preparation
-- Resume generation
+- Multi-source web search to collect candidate evidence for each query
+- Neural semantic passage reranking to select the most relevant context
+- Real-time streaming answer generation
+- Interactive follow-up research to refine and extend a line of inquiry
 
----
+```mermaid
+flowchart LR
+    A[User Query] --> B[Multi-Source Web Search]
+    B --> C[Neural Semantic Reranking]
+    C --> D[LLM Answer Generation]
+    D --> E[Streaming Response]
+    E --> F[Follow-up Research]
+    F --> B
+```
 
-### Local LLM Assistant
-
-**Local AI Application**
-
-A privacy-focused conversational AI application built around locally hosted language models.
-
-**Stack:** Python • Streamlit • Ollama • Llama
-
-**Key capabilities**
-
-- Local LLM inference
-- Streaming responses
-- Conversational interface
-- Session-based chat history
-- No dependency on external model hosting
+**Stack:** Python · RAG · Semantic Reranking · LLM Streaming · AI Agents  
+[![Repository](https://img.shields.io/badge/Repository-AIRA--AI-0D1117?style=flat-square&logo=github)](https://github.com/harinaathb/AIRA-AI) ![Stars](https://img.shields.io/github/stars/harinaathb/AIRA-AI?style=flat-square&logo=github&labelColor=0D1117&color=00BFFF)
 
 ---
 
-### Solar Power Generation Prediction
+### 2. Interview-PrepAI SaaS — AI Interview Preparation Platform
 
-**Machine Learning Forecasting**
+**Problem.** Candidates rarely know how their profile measures up against a specific role, or what to study next.
+**Solution.** A full-stack SaaS that analyzes a candidate profile against a job description and produces a personalized preparation plan and an ATS-optimized resume.
 
-A machine-learning project focused on predicting solar power generation using ensemble gradient-boosting models.
+**Highlights**
 
-**Models:** CatBoost • LightGBM • XGBoost
+- Skill-gap analysis between candidate profile and job description
+- 30-day skill-gap learning roadmap
+- Technical and behavioral interview question generation using the Gemini API
+- ATS-optimized resume compilation with PDF export via Puppeteer
+- JWT-based authentication with MongoDB persistence
 
-**Focus areas**
+```mermaid
+flowchart LR
+    A[Profile + Job Description] --> B[Skill-Gap Analysis]
+    B --> C[30-Day Roadmap]
+    B --> D[Technical + Behavioral Questions]
+    B --> E[ATS-Optimized Resume]
+    E --> F[PDF Export]
+```
 
-- Data preprocessing
-- Feature engineering
-- Model training
-- Model comparison
-- Solar power prediction
-
----
-
-## Problem Solving
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/B_harinaath?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
-</p>
-
----
-
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harinaathb&theme=github_dark" width="450" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harinaathb&theme=github_dark" width="450" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=harinaathb&theme=dark&border_radius=10" width="450" alt="GitHub Streak" />
-</p>
+**Stack:** React · Node.js · Express · MongoDB · Gemini API · JWT · Puppeteer  
+[![Repository](https://img.shields.io/badge/Repository-interview--prepAI--saas-0D1117?style=flat-square&logo=github)](https://github.com/harinaathb/interview-prepAI-saas) ![Stars](https://img.shields.io/github/stars/harinaathb/interview-prepAI-saas?style=flat-square&logo=github&labelColor=0D1117&color=00BFFF)
 
 ---
 
-## Contribution Activity
+### 3. Cold Chain Logistics — Temperature-Controlled Supply Chain
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harinaathb&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity" />
-</p>
+**Problem.** Perishable and temperature-sensitive goods lose value and safety when conditions are not controlled and visible along the supply chain.
+**Solution.** A logistics project focused on managing and monitoring temperature-controlled shipments from origin to delivery.
+
+**Highlights**
+
+- Designed for perishable and temperature-sensitive goods in transit
+- Shipment management across the cold chain
+- Focus on visibility, reliability, and spoilage reduction
+
+[![Repository](https://img.shields.io/badge/Repository-cold--chain--logistics-0D1117?style=flat-square&logo=github)](https://github.com/harinaathb/cold-chain-logistics) ![Stars](https://img.shields.io/github/stars/harinaathb/cold-chain-logistics?style=flat-square&logo=github&labelColor=0D1117&color=00BFFF)
+
+---
+
+## Engineering Approach
+
+`BUILD` → `LEARN` → `EXPERIMENT` → `DEBUG` → `DEPLOY`
+
+- **Ship end to end:** a project is done when it runs from data to interface.
+- **Ground AI outputs:** retrieval, reranking, and evaluation over unchecked generation.
+- **Keep it maintainable:** clear structure, documented setup, reproducible environments.
 
 ---
 
@@ -196,7 +142,7 @@ A machine-learning project focused on predicting solar power generation using en
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+    <img src="https://raw.githubusercontent.com/harinaathb/harinaathb/output/github-contribution-grid-snake.svg" alt="GitHub contribution graph snake animation" />
   </picture>
 </p>
 
@@ -217,31 +163,19 @@ I'm interested in:
 ## Connect
 
 <p align="center">
-
-<a href="https://github.com/harinaathb">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-</a>
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-</a>
-
-<a href="mailto:harinaath.b2024official@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-
+  <a href="https://github.com/harinaathb">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/harinaath-b-632428346">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:harinaath.b2024official@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
 </p>
-
----
 
 <div align="center">
 
-### SYSTEM STATUS
-
-`BUILD` → `LEARN` → `EXPERIMENT` → `DEBUG` → `DEPLOY`
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=harinaathb&label=PROFILE+VIEWS&color=00BFFF&style=flat" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=harinaathb&label=PROFILE+VIEWS&color=00BFFF&style=flat" alt="Profile views" />
 
 </div>
