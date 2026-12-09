@@ -140,7 +140,7 @@ flowchart LR
 
 <p align="center">
   <a href="https://github.com/harinaathb">
-    <img src="https://ghchart.rshah.org/00BFFF/harinaathb" alt="harinaathb GitHub contribution graph" width="100%" />
+    <img src="https://ghchart.rshah.org/harinaathb" alt="harinaathb GitHub contribution graph" width="100%" />
   </a>
 </p>
 
