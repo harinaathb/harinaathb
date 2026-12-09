@@ -139,7 +139,9 @@ flowchart LR
 ## Contribution Graph
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar for harinaathb" width="100%" />
+  <a href="https://github.com/harinaathb">
+    <img src="https://github-contributions-api.deno.dev/harinaathb.svg" alt="harinaathb GitHub contribution graph" width="100%" />
+  </a>
 </p>
 
 ---
