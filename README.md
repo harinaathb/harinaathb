@@ -139,9 +139,7 @@ flowchart LR
 ## Contribution Graph
 
 <p align="center">
-  <a href="https://github.com/harinaathb">
-    <img src="https://ghchart.rshah.org/harinaathb" alt="harinaathb GitHub contribution graph" width="100%" />
-  </a>
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution calendar for harinaathb" width="100%" />
 </p>
 
 ---
